@@ -28,9 +28,15 @@ port = 6600
 [display]
 format = [%name%: &[[%artist%|%performer%|%composer%|%albumartist%] - ]%title%]|%name%|[[%artist%|%performer%|%composer%|%albumartist%] - ]%title%|%file%
 idle_message = No song playing
-show_queue = true                       # Show queue/position info while playing? (true/false)
-show_queue_idle = (value of show_queue) # Show queue/position info while idle? (true/false)
-# lua_filter = ~/.mpc-bar-filter.lua    # Path to a Lua filter script
+
+# Show queue/position info while playing? (true/false)
+show_queue = true
+
+# Show queue/position info while idle? (true/false)
+show_queue_idle = (value of show_queue)
+
+# Path to a Lua filter script
+# lua_filter = ~/.mpc-bar-filter.lua
 ```
 
 ## Lua filter
